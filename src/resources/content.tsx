@@ -65,19 +65,15 @@ const home: Home = {
   label: "Home",
   title: `${person.name} — Mechanical Engineering`,
   description: `Portfolio of ${person.name}, a mechanical engineering student at North Carolina State University with experience in thin-film research, aerospace projects, mechanical design, and sensor integration.`,
-  headline: <>Vedant's Engineering Portfolio</>,
+  headline: <>Vedant Patel | Mechanical Engineering</>,
   featured: {
-    display: false,
-    title: <>Featured Work</>,
-    href: "/work/water-analyzer-biofilter-system",
+    display: true,
+    title: <>Inside the wind tunnel build</>,
+    href: "/blog/building-a-wind-tunnel",
   },
   subline: (
     <>
-      I'm <strong>Vedant Patel</strong>, a mechanical engineering student at{" "}
-      <strong>North Carolina State University</strong>. My experience spans
-      thin-film research at Brookhaven National Laboratory, aerospace
-      projects, and building systems that combine mechanical design,
-      electronics, and software.
+      At Brookhaven National Laboratory, I reduced nanoscale pattern defects by <strong>85%</strong>. At NC State, I design and print hardware for a modular wind tunnel. I’m looking for a <strong>Summer 2027 mechanical engineering internship</strong>.
     </>
   ),
 };
@@ -140,13 +136,10 @@ const about: About = {
             in Upton, New York.
           </>,
           <>
-            Optimized low-temperature atomic layer deposition processes
-            to develop stable, repeatable hybrid organic-inorganic thin
-            films and help mitigate nanoscale pattern collapse.
+            Compared thin films deposited at 200, 400, and 600 ALD cycles and achieved thickness repeatability within 2 nm.
           </>,
           <>
-            Applied data analysis to experimental findings supporting
-            research in thin-film processing and electron-beam lithography.
+            Traced nanoscale pattern collapse to process conditions and adjusted the deposition parameters, reducing defects by 85%.
           </>,
         ],
         images: [],
@@ -170,16 +163,13 @@ const about: About = {
       {
         company: "Astro-Mechanics Club",
         timeframe: "February 2026 – May 2026",
-        role: "Mechanical and Materials/Thermals/Structures Subteam Member",
+        role: "Materials, Thermals, and Structures Lead",
         achievements: [
           <>
-            Supported CubeSat development through structural and thermal
-            analysis as part of the Mechanical and
-            Materials/Thermals/Structures subteam at UNC Charlotte.
+            Checked the CubeSat’s structural and thermal performance against 21 flight specifications.
           </>,
           <>
-            Contributed to group discussions and fabrication supporting
-            the team's satellite development work.
+            Coordinated analysis and fabrication across the materials, thermals, and structures subteam.
           </>,
         ],
         images: [],
