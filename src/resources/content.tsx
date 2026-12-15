@@ -108,9 +108,10 @@ const about: About = {
   },
   work: {
     display: true,
-    title: "Experience, Engineering Projects & Activities",
+    title: "Professional Experience",
     experiences: [
       {
+        category: "Professional Experience",
         company: "Brookhaven National Laboratory",
         timeframe: "May 2026 – July 2026",
         role: "Manufacturing Intern | Upton, NY",
@@ -123,6 +124,7 @@ const about: About = {
         images: [],
       },
       {
+        category: "Engineering Projects",
         company: "Modular Wind Tunnel and NACA 2412 Airfoil",
         timeframe: "August 2026 – Present",
         role: "Engineering Project",
@@ -133,6 +135,7 @@ const about: About = {
         images: [],
       },
       {
+        category: "Engineering Projects",
         company: "Astro-Mechanics Club",
         timeframe: "February 2026 – May 2026",
         role: "CubeSat Materials, Thermals, and Structures Lead",
@@ -143,6 +146,7 @@ const about: About = {
         images: [],
       },
       {
+        category: "Engineering Projects",
         company: "Water Analyzer and Biofilter System",
         timeframe: "August 2025 – December 2025",
         role: "ENGR 1300 | Charlotte, NC",
@@ -153,6 +157,7 @@ const about: About = {
         images: [],
       },
       {
+        category: "Engineering Projects",
         company: "Fiberglass Composite Tensile Testing",
         timeframe: "October 2026 – November 2026",
         role: "Engineering Project",
@@ -163,6 +168,7 @@ const about: About = {
         images: [],
       },
       {
+        category: "Extracurricular Activities",
         company: "NC State High-Powered Rocketry Club",
         timeframe: "August 2026 – Present",
         role: "Member | Raleigh, NC",
@@ -172,6 +178,7 @@ const about: About = {
         images: [],
       },
       {
+        category: "Extracurricular Activities",
         company: "American Institute of Aeronautics and Astronautics (AIAA)",
         timeframe: "August 2025 – Present",
         role: "Member",

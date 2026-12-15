@@ -28,17 +28,25 @@ export async function generateMetadata() {
 }
 
 export default function About() {
+  const experiences = about.work.experiences;
+  const categoryOf = (entry: (typeof experiences)[number]) =>
+    entry.category ?? about.work.title;
+  const sections = Array.from(new Set(experiences.map(categoryOf))).map((title) => ({
+    title,
+    entries: experiences.filter((entry) => categoryOf(entry) === title),
+  }));
+
   const structure = [
     {
       title: about.intro.title,
       display: about.intro.display,
       items: [],
     },
-    {
-      title: about.work.title,
+    ...sections.map(({ title, entries }) => ({
+      title,
       display: about.work.display,
-      items: about.work.experiences.map((experience) => experience.company),
-    },
+      items: entries.map((entry) => entry.company),
+    })),
     {
       title: about.studies.title,
       display: about.studies.display,
@@ -202,15 +210,15 @@ export default function About() {
             </Column>
           )}
 
-          {about.work.display && (
-            <>
-              <Heading as="h2" id={about.work.title} variant="display-strong-s" marginBottom="m">
-                {about.work.title}
+          {about.work.display && sections.map(({ title, entries }) => (
+            <React.Fragment key={title}>
+              <Heading as="h2" id={title} variant="display-strong-s" marginBottom="24">
+                {title}
               </Heading>
-              <Column fillWidth gap="l" marginBottom="40">
-                {about.work.experiences.map((experience, index) => (
+              <Column fillWidth gap="32" marginBottom="48">
+                {entries.map((experience, index) => (
                   <Column key={`${experience.company}-${experience.role}-${index}`} fillWidth>
-                    <Row fillWidth horizontal="between" vertical="end" marginBottom="4">
+                    <Row fillWidth horizontal="between" vertical="center" gap="8" wrap marginBottom="4">
                       <Text id={experience.company} variant="heading-strong-l">
                         {experience.company}
                       </Text>
@@ -258,8 +266,8 @@ export default function About() {
                   </Column>
                 ))}
               </Column>
-            </>
-          )}
+            </React.Fragment>
+          ))}
 
           {about.studies.display && (
             <>
