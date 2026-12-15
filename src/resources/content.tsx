@@ -201,7 +201,7 @@ const about: About = {
             <br />
             August 2026 – Present | Raleigh, NC
             <br />
-            Expected graduation December 2028 | GPA 4.0
+            Expected graduation December 2028
             <br />
             <strong>Coursework</strong>
             <br />
