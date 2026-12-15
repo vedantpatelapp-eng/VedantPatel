@@ -15,7 +15,7 @@ const person: Person = {
   name: "Vedant Patel",
   role: "Mechanical Engineering Student",
   avatar: "/images/avatar.jpg",
-  email: "vedantpatel.app@gmail.com",
+  email: "vpatel35@ncsu.edu",
   location: "America/New_York",
   languages: [],
 };
@@ -73,7 +73,7 @@ const home: Home = {
   },
   subline: (
     <>
-      At Brookhaven National Laboratory, I reduced nanoscale pattern defects by <strong>85%</strong>. At NC State, I design and print hardware for a modular wind tunnel. I’m looking for a <strong>Summer 2027 mechanical engineering internship</strong>.
+      I study mechanical engineering at NC State. At Brookhaven National Laboratory, I calibrated thin-film growth for photoresists. I’m now building a <strong>modular wind tunnel</strong> to compare foam and 3D-printed airfoils.
     </>
   ),
 };
@@ -82,7 +82,7 @@ const about: About = {
   path: "/about",
   label: "About",
   title: `About – ${person.name}`,
-  description: `Meet ${person.name}, a mechanical engineering student at North Carolina State University from Cary, North Carolina.`,
+  description: `Meet ${person.name}, a mechanical engineering student at North Carolina State University.`,
   tableOfContent: {
     display: true,
     subItems: false,
@@ -99,124 +99,84 @@ const about: About = {
     title: "Introduction",
     description: (
       <>
-        I'm Vedant Patel, a junior pursuing a Bachelor of Science in
-        Mechanical Engineering at North Carolina State University.
-        Originally from Cary, North Carolina, I'm interested in aerospace,
-        advanced manufacturing, and bringing mechanical systems to life
-        through design, programming, and experimentation.
+        I’m Vedant Patel, a mechanical engineering student at North Carolina State University. I expect to graduate in December 2028.
         <br />
         <br />
-        At Brookhaven National Laboratory, I researched hybrid photoresists
-        for nanolithography and optimized low-temperature atomic layer
-        deposition processes for thin films. I've also supported CubeSat
-        structural and thermal analysis and collaborated on aerospace
-        design projects.
-        <br />
-        <br />
-        My hands-on projects include a water analyzer and biofilter system
-        with a Fusion 360-designed, 3D-printed enclosure and a microcontroller
-        integrating water-quality sensors. I enjoy connecting CAD,
-        fabrication, electronics, and data analysis to develop and improve
-        working systems.
+        At Brookhaven National Laboratory, I measured how much a photoresist film grew with each deposition cycle. My current project is a modular wind tunnel for comparing foam and 3D-printed versions of the same NACA 2412 airfoil.
       </>
     ),
   },
   work: {
     display: true,
-    title: "Work Experience & Involvement",
+    title: "Experience, Engineering Projects & Activities",
     experiences: [
       {
         company: "Brookhaven National Laboratory",
         timeframe: "May 2026 – July 2026",
-        role: "Manufacturing Intern",
+        role: "Manufacturing Intern | Upton, NY",
         achievements: [
-          <>
-            Researched molecularly engineered hybrid photoresists for
-            nanolithography with Dr. Chang-Yong Nam and Dr. Nikhil Tiwale
-            in Upton, New York.
-          </>,
-          <>
-            Compared thin films deposited at 200, 400, and 600 ALD cycles and achieved thickness repeatability within 2 nm.
-          </>,
-          <>
-            Traced nanoscale pattern collapse to process conditions and adjusted the deposition parameters, reducing defects by 85%.
-          </>,
+          <>At Brookhaven’s Center for Functional Nanomaterials, a U.S. Department of Energy user facility, I deposited candidate photoresist films at 85 °C using atomic layer deposition (ALD).</>,
+          <>I used spectroscopic ellipsometry and linear regression to calibrate film growth per ALD cycle.</>,
+          <>I set whole-wafer recipes for 20 nm of titanium oxide (500 ALD cycles) and 30 nm of titanium–aluminum oxide (300 cycles).</>,
+          <>I measured film thickness before and after timed etches to screen electron-beam lithography developers, targeting etch times under one minute.</>,
         ],
         images: [],
       },
       {
-        company: "Autodesk",
-        timeframe: "January 2026 – Present",
-        role: "Design and Make Ambassador",
+        company: "Modular Wind Tunnel and NACA 2412 Airfoil",
+        timeframe: "August 2026 – Present",
+        role: "Engineering Project",
         achievements: [
-          <>
-            Engage with students, artists, and professionals to support
-            a collaborative design and manufacturing community.
-          </>,
-          <>
-            Showcase projects and mentor peers on design and
-            manufacturing techniques.
-          </>,
+          <>I modeled a modular wind tunnel in SolidWorks and FDM-printed most of its components, including sections of the airflow path and fan assembly.</>,
+          <>I modeled a NACA 2412 airfoil and developed a test plan to compare foam and 3D-printed specimens under identical flow conditions.</>,
         ],
         images: [],
       },
       {
         company: "Astro-Mechanics Club",
         timeframe: "February 2026 – May 2026",
-        role: "Materials, Thermals, and Structures Lead",
+        role: "CubeSat Materials, Thermals, and Structures Lead",
         achievements: [
-          <>
-            Checked the CubeSat’s structural and thermal performance against 21 flight specifications.
-          </>,
-          <>
-            Coordinated analysis and fabrication across the materials, thermals, and structures subteam.
-          </>,
+          <>I evaluated the CubeSat’s structural and thermal performance against 21 flight specifications to guide mechanical design and fabrication.</>,
+          <>I led the materials, thermals, and structures subteam and worked with the fabrication team to address our findings during the build.</>,
         ],
         images: [],
       },
       {
-        company: "American Institute of Aeronautics and Astronautics",
+        company: "Water Analyzer and Biofilter System",
+        timeframe: "August 2025 – December 2025",
+        role: "ENGR 1300 | Charlotte, NC",
+        achievements: [
+          <>I designed the enclosure in Fusion 360 and refined sensor placement with teammates before FDM-printing the housing for the filtration hardware and electronics.</>,
+          <>I programmed a microcontroller to log turbidity and total dissolved solids in real time. I built and tested the biofilter upstream of the sensors.</>,
+        ],
+        images: [],
+      },
+      {
+        company: "Fiberglass Composite Tensile Testing",
+        timeframe: "October 2026 – November 2026",
+        role: "Engineering Project",
+        achievements: [
+          <>I vacuum-bagged two four-ply fiberglass–epoxy dog-bone specimens with 0° and 45° fiber orientations.</>,
+          <>I used a data acquisition system to record quarter-bridge strain during nominal 25-lbf load steps on a universal testing machine and estimated the tensile modulus.</>,
+        ],
+        images: [],
+      },
+      {
+        company: "NC State High-Powered Rocketry Club",
+        timeframe: "August 2026 – Present",
+        role: "Member | Raleigh, NC",
+        achievements: [
+          <>I modeled rocket nose cones and structural components in SolidWorks and Onshape and prepared the designs for 3D printing.</>,
+        ],
+        images: [],
+      },
+      {
+        company: "American Institute of Aeronautics and Astronautics (AIAA)",
         timeframe: "August 2025 – Present",
         role: "Member",
         achievements: [
-          <>
-            Collaborate with peers on aerospace design concepts through
-            AIAA involvement in Charlotte and Raleigh.
-          </>,
-          <>
-            Participate in workshops such as Design Build Fly,
-            collaborating with teammates to develop foam airplanes.
-          </>,
-        ],
-        images: [],
-      },
-      {
-        company: "DPR Construction",
-        timeframe: "August 2022 – June 2024",
-        role: "Mentee",
-        achievements: [
-          <>
-            Participated in hands-on mentorship in Durham, North Carolina,
-            involving project planning, organization, and real-world
-            construction and engineering workflows.
-          </>,
-          <>
-            Developed teamwork, communication, and problem-solving skills
-            through collaborative mentorship activities.
-          </>,
-        ],
-        images: [],
-      },
-      {
-        company: "Cary Teen Council",
-        timeframe: "June 2021 – June 2025",
-        role: "Volunteer Member",
-        achievements: [
-          <>
-            Contributed more than 200 hours of community service through
-            town-sponsored events, outreach programs, and service projects
-            in Cary, North Carolina.
-          </>,
+          <>I designed and built foam aircraft with teammates in AIAA workshops and Design Build Fly activities.</>,
         ],
         images: [],
       },
@@ -230,14 +190,15 @@ const about: About = {
         name: "North Carolina State University",
         description: (
           <>
-            <strong>
-              Bachelor of Science in Mechanical Engineering — In Progress
-            </strong>
+            <strong>B.S. in Mechanical Engineering</strong>
             <br />
             August 2026 – Present | Raleigh, NC
             <br />
-            Currently a junior. Related coursework includes Engineering
-            Statics.
+            Expected graduation December 2028 | GPA 4.0
+            <br />
+            <strong>Coursework</strong>
+            <br />
+            Engineering Statics, Dynamics, Solid Mechanics, and Thermal-Fluid Sciences
           </>
         ),
       },
@@ -245,12 +206,9 @@ const about: About = {
         name: "University of North Carolina at Charlotte",
         description: (
           <>
-            <strong>Previous Undergraduate Studies</strong>
-            <br />
             August 2025 – May 2026 | Charlotte, NC
             <br />
-            Studied Mechanical Engineering with a minor in Mathematics
-            before transferring to North Carolina State University.
+            Completed mechanical engineering coursework before transferring to NC State.
           </>
         ),
       },
@@ -261,54 +219,23 @@ const about: About = {
     title: "Technical Skills",
     skills: [
       {
-        title: "CAD & Manufacturing",
-        description: (
-          <>
-            SolidWorks, Fusion 360, AutoCAD, Onshape, and 3D printing.
-            Designed and 3D-printed the complete enclosure for a water
-            analyzer and biofilter system.
-          </>
-        ),
+        title: "CAD and Manufacturing",
+        description: <>SolidWorks, Onshape, Fusion 360, AutoCAD, and FDM 3D printing.</>,
         images: [],
       },
       {
-        title: "Programming",
-        description: (
-          <>
-            Python, C++, Java, HTML, MATLAB, NumPy, and Scikit-learn.
-          </>
-        ),
+        title: "Engineering and Research",
+        description: <>Structural and thermal analysis, data analysis, atomic layer deposition (ALD), thin films, and electron-beam lithography.</>,
         images: [],
       },
       {
-        title: "Hardware & Sensor Integration",
-        description: (
-          <>
-            Raspberry Pi, microcontrollers, and sensor integration.
-            Programmed a microcontroller with turbidity and total
-            dissolved solids sensors for real-time water testing.
-          </>
-        ),
+        title: "Hardware",
+        description: <>Raspberry Pi, microcontrollers, sensor integration, and electronics.</>,
         images: [],
       },
       {
-        title: "Research & Analysis",
-        description: (
-          <>
-            Atomic layer deposition, thin films, electron-beam
-            lithography, data analysis, and structural and thermal
-            analysis.
-          </>
-        ),
-        images: [],
-      },
-      {
-        title: "Certifications",
-        description: (
-          <>
-            Autodesk AutoCAD Certification and Python Certification.
-          </>
-        ),
+        title: "Software",
+        description: <>Microsoft Excel (basic), MATLAB, Python, Java, HTML, NumPy, and Scikit-learn.</>,
         images: [],
       },
     ],
